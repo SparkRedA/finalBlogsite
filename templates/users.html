@@ -1,0 +1,49 @@
+
+{% extends "base.html" %}
+
+{% block title %}Users{% endblock %}
+
+{% block content %}
+
+<h1>Registered Users</h1>
+
+{% for user in users %}
+
+<div class="post">
+
+    <h3>{{ user.username }}</h3>
+
+    <p>Posts: {{ user.posts | length }}</p>
+
+    <p>Comments: {{ user.comments | length }}</p>
+
+    {% if current_user.id == user.id %}
+
+        <p>This is your account.</p>
+
+        <div class="actions">
+
+            <a class="button"
+               href="{{ url_for('edit_user', id=user.id) }}">
+                Edit Account
+            </a>
+
+            <form method="POST"
+                  action="{{ url_for('delete_user', id=user.id) }}"
+                  onsubmit="return confirm('Delete your account and associated content?');">
+
+                <button class="danger" type="submit">
+                    Delete Account
+                </button>
+
+            </form>
+
+        </div>
+
+    {% endif %}
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

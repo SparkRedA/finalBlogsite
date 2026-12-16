@@ -1,0 +1,258 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+    line-height: 1.6;
+}
+
+
+/* Navigation */
+
+nav {
+    background-color: #172554;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+.nav-links span {
+    color: #bfdbfe;
+}
+
+.nav-links form {
+    margin: 0;
+}
+
+
+/* Main Content */
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    min-height: 75vh;
+}
+
+h1 {
+    color: #172554;
+}
+
+h2, h3 {
+    margin-top: 0;
+}
+
+
+/* Blog Posts */
+
+.post {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    overflow-wrap: anywhere;
+}
+
+.author {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.post-content {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* Comments */
+
+.comment {
+    background-color: #f1f5f9;
+    border-left: 4px solid #2563eb;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    overflow-wrap: anywhere;
+}
+
+.comment p {
+    white-space: pre-wrap;
+}
+
+
+/* Forms */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #93c5fd;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+/* Buttons */
+
+button, .button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+    font-family: Arial, sans-serif;
+}
+
+button:hover, .button:hover {
+    background-color: #1d4ed8;
+}
+
+.danger {
+    background-color: #dc2626;
+}
+
+.danger:hover {
+    background-color: #b91c1c;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.actions form {
+    margin: 0;
+}
+
+
+/* Login and Registration */
+
+.auth-container {
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.auth-container h1 {
+    text-align: center;
+}
+
+.auth-container p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.auth-container button {
+    margin-top: 10px;
+}
+
+
+/* Notifications */
+
+.flash-message {
+    background-color: #dbeafe;
+    color: #172554;
+    border: 1px solid #93c5fd;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+
+/* Other Elements */
+
+hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 25px 0;
+}
+
+a {
+    color: #2563eb;
+}
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Mobile Styling */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .post {
+        padding: 15px;
+    }
+
+}

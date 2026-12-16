@@ -1,0 +1,43 @@
+
+{% extends "base.html" %}
+
+{% block title %}Add Post{% endblock %}
+
+{% block content %}
+
+<h1>Create a Blog Post</h1>
+
+<div class="post">
+
+    <p>Posting as {{ current_user.username }}</p>
+
+    <form method="POST">
+
+        <label>Title:</label>
+
+        <input type="text"
+               name="title"
+               placeholder="Enter post title"
+               maxlength="150"
+               required>
+
+        <label>Content:</label>
+
+        <textarea name="content"
+                  placeholder="Write your blog post..."
+                  rows="10"
+                  required></textarea>
+
+        <button type="submit">
+            Create Post
+        </button>
+
+    </form>
+
+</div>
+
+<a href="{{ url_for('index') }}">
+    Cancel
+</a>
+
+{% endblock %}

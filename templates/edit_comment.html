@@ -1,0 +1,32 @@
+
+{% extends "base.html" %}
+
+{% block title %}Edit Comment{% endblock %}
+
+{% block content %}
+
+<h1>Edit Comment</h1>
+
+<div class="post">
+
+    <form method="POST">
+
+        <label>Comment:</label>
+
+        <textarea name="content"
+                  rows="5"
+                  required>{{ comment.content }}</textarea>
+
+        <button type="submit">
+            Save Changes
+        </button>
+
+    </form>
+
+</div>
+
+<a href="{{ url_for('index') }}">
+    Cancel
+</a>
+
+{% endblock %}
